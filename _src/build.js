@@ -39,7 +39,7 @@ const NAV = [
   ["contact.html", "Contact"],
 ];
 
-const LOGO = `<svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1f2b42"/><path d="M16 5.5l2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L6 12.7l7.1-.6z" fill="#f0b54a"/></svg>`;
+const LOGO = `<svg viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="112" fill="#1f2b42"/><rect x="112" y="118" width="288" height="78" rx="39" fill="#f5b84f"/><rect x="217" y="150" width="78" height="248" rx="39" fill="#f5b84f"/><circle cx="378" cy="372" r="34" fill="#fff"/></svg>`;
 
 const badge = (k) =>
   `<a class="play-badge" href="${play(SITE.apps[k].pkg)}" target="_blank" rel="noopener"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get ${SITE.apps[k].name} on Google Play" width="210" height="81"></a>`;
@@ -89,7 +89,11 @@ function layout(meta, body, out) {
 <meta name="theme-color" content="#1f2b42">
 <meta name="google-site-verification" content="k-M0Wj5RI_p5N-It8eVOnpVdlRQbELvghkANK9J4iPM">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1341061237626351" crossorigin="anonymous"></script>
-<link rel="icon" href="${root}assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/img/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
